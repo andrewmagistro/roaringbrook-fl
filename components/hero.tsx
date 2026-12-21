@@ -45,17 +45,17 @@ export default function Hero() {
       </motion.div>
 
       <div className="container relative z-20 mx-auto max-w-7xl px-6 pb-20 pt-28">
-        <motion.p
+        <motion.h1
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.05 }}
-          className="eyebrow mb-7 text-cream/75"
+          className="eyebrow mb-7 font-sans text-cream/75"
         >
-          <span className="h-1.5 w-1.5 rounded-full bg-gold" />
-          Attorney Owned &amp; Operated · Florida Title &amp; Escrow
-        </motion.p>
+          <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-gold" aria-hidden="true" />
+          Attorney-Owned Title Insurance &amp; Closings · Melbourne, Brevard County &amp; Statewide Florida
+        </motion.h1>
 
-        <h1 className="font-serif leading-[1.02] tracking-[-0.03em] text-cream text-[clamp(3rem,9vw,7.5rem)]">
+        <p className="font-serif leading-[1.02] tracking-[-0.03em] text-cream text-[clamp(3rem,9vw,7.5rem)]">
           {words.map((w, i) => (
             <span key={w} className="block overflow-hidden pb-1">
               <motion.span
@@ -69,7 +69,7 @@ export default function Hero() {
               </motion.span>
             </span>
           ))}
-        </h1>
+        </p>
 
         <div className="mt-10 grid gap-10 lg:grid-cols-12 lg:items-end">
           <motion.p

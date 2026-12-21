@@ -4,7 +4,8 @@ import Consultation from "@/components/consultation";
 import Credentials from "@/components/credentials";
 
 export const metadata: Metadata = {
-  title: "Contact | Roaring Brook Title and Escrow Agency",
+  title: "Contact Our Melbourne, FL Title Company | Roaring Brook Title & Escrow",
+  alternates: { canonical: "/contact" },
   description:
     "Reach Roaring Brook Title and Escrow Agency in Melbourne, Florida. Call (321) 498-0135 or send us a message — calls are returned the same day.",
 };

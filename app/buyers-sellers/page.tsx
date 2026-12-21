@@ -5,7 +5,8 @@ import PageHero from "@/components/page-hero";
 import StatBar from "@/components/stat-bar";
 
 export const metadata: Metadata = {
-  title: "For Buyers & Sellers | Roaring Brook Title and Escrow Agency",
+  title: "Title Insurance for Home Buyers & Sellers in Brevard County, FL | Roaring Brook",
+  alternates: { canonical: "/buyers-sellers" },
   description:
     "Convenient Florida closings for buyers and sellers — at our office, your realtor's office, your new home, or fully remote. Residential, commercial, and FSBO.",
 };

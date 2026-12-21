@@ -5,7 +5,8 @@ import StatBar from "@/components/stat-bar";
 import FamilySlideshow from "@/components/family-slideshow";
 
 export const metadata: Metadata = {
-  title: "Meet Chris Kimler | Roaring Brook Title and Escrow Agency",
+  title: "Chris Kimler, Attorney & Title Agent | Roaring Brook Title & Escrow, Melbourne FL",
+  alternates: { canonical: "/about" },
   description:
     "Roaring Brook Title and Escrow Agency is owned and operated by Chris Kimler, an attorney and title agent with 30 years of experience and over $1.5 billion in transactions.",
 };

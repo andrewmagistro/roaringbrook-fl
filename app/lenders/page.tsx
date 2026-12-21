@@ -4,7 +4,8 @@ import FeatureBlocks, { type FeatureBlock } from "@/components/feature-blocks";
 import StatBar from "@/components/stat-bar";
 
 export const metadata: Metadata = {
-  title: "For Lenders | Roaring Brook Title and Escrow Agency",
+  title: "Title & Closing Services for Lenders in Florida | Roaring Brook Title & Escrow",
+  alternates: { canonical: "/lenders" },
   description:
     "Comprehensive lender services in Florida: CertifID wire fraud protection, clean commitments, prompt mortgage recording, and on-time policy issuance.",
 };

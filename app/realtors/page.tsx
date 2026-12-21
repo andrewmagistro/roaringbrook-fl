@@ -4,7 +4,8 @@ import FeatureBlocks, { type FeatureBlock } from "@/components/feature-blocks";
 import StatBar from "@/components/stat-bar";
 
 export const metadata: Metadata = {
-  title: "For Realtors | Roaring Brook Title and Escrow Agency",
+  title: "Title Company for Realtors in Melbourne & Brevard County, FL | Roaring Brook",
+  alternates: { canonical: "/realtors" },
   description:
     "Accurate, on-time Florida closings for real estate agents. Real-time secure portal updates, proactive communication, and closings on your terms.",
 };
