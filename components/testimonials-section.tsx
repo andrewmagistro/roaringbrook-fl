@@ -58,6 +58,10 @@ const firstColumn = testimonials.slice(0, 3);
 const secondColumn = testimonials.slice(3, 6);
 const thirdColumn = testimonials.slice(6, 9);
 
+// Set to the Melbourne Google Business Profile review link once it is verified.
+// (The old link pointed to the Pennsylvania listing.)
+const GOOGLE_REVIEW_URL = "";
+
 export default function TestimonialsSection() {
   return (
     <section id="testimonials" className="bg-background py-24 relative overflow-hidden">
@@ -82,7 +86,7 @@ export default function TestimonialsSection() {
               </svg>
             ))}
             <span className="ml-2 text-ink font-semibold text-sm">4.8</span>
-            <span className="text-ink-soft text-sm ml-1">· 150+ Google Reviews</span>
+            <span className="text-ink-soft text-sm ml-1">· 150+ Google Reviews from our Pennsylvania office</span>
           </div>
           <p className="text-center mt-4 text-ink-soft">
             Buyers, sellers, realtors, and lenders trust Roaring Brook Title & Escrow
@@ -102,7 +106,8 @@ export default function TestimonialsSection() {
           />
         </div>
 
-        {/* Leave a review button */}
+        {/* Leave a review button: hidden until GOOGLE_REVIEW_URL is set to the verified Melbourne profile */}
+        {GOOGLE_REVIEW_URL && (
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -112,7 +117,7 @@ export default function TestimonialsSection() {
         >
           <p className="text-muted-foreground text-sm">Happy with our service?</p>
           <a
-            href="https://www.google.com/maps/place/Roaring+Brook+Abstract+Company+Inc/@41.3246706,-74.8100715,17z/data=!4m8!3m7!1s0x89c35b1453fb7eb5:0x7f41d3d26c3d8adc!8m2!3d41.3246706!4d-74.8074966!9m1!1b1!16s%2Fg%2F11cn6rvjms?entry=ttu&g_ep=EgoyMDI2MDUxMy4wIKXMDSoASAFQAw%3D%3D"
+            href={GOOGLE_REVIEW_URL}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-3 bg-card border border-navy/20 text-navy font-semibold px-8 py-3.5 rounded-full hover:bg-navy hover:text-cream hover:border-navy transition-all duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] shadow-soft hover:shadow-teal active:scale-[0.97]"
@@ -126,6 +131,7 @@ export default function TestimonialsSection() {
             Leave Us a Google Review
           </a>
         </motion.div>
+        )}
       </div>
     </section>
   );

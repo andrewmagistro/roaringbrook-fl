@@ -32,6 +32,7 @@ export const metadata: Metadata = {
     images: [{ url: "/logo-rb-horizontal-navy.png", alt: "Roaring Brook Title & Escrow Agency" }],
   },
   twitter: { card: "summary_large_image" },
+  verification: { google: "oXz_AyANcNrcO2DhcjAQO2XpE6XPqgsHKj-7ZZiFkkU" },
 };
 
 const BUSINESS_ID = `${SITE_URL}/#business`;
