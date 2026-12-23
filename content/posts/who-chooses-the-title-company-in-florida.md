@@ -16,7 +16,7 @@ So before anyone argues about which title company to use, look at which box is c
 
 ## Why it differs around the state
 
-Florida has no single statewide rule. In most counties, including Brevard, Orange, Hillsborough and Palm Beach, local custom is for the seller to pay the owner's policy. A handful of counties, most notably Miami-Dade and Broward, have the opposite custom, with the buyer paying and choosing. Custom only fills in the blanks. Anything the buyer and seller agree to in writing wins.
+Florida has no single statewide rule. In most counties, including Brevard, Orange, Seminole and Volusia, local custom is for the seller to pay the owner's policy. A handful of counties, most notably Miami-Dade and Broward, have the opposite custom, with the buyer paying and choosing. Custom only fills in the blanks. Anything the buyer and seller agree to in writing wins.
 
 ## What buyers can still control
 

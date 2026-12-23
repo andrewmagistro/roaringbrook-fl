@@ -95,8 +95,10 @@ export default function PostPage({ params }: { params: { slug: string } }) {
         <div className="container mx-auto max-w-3xl px-6">
           <Markdown source={post.body} />
           <p className="mt-14 border-t border-border pt-6 text-sm leading-relaxed text-ink-soft">
-            This article is general information about Florida real estate and title insurance, not legal advice for your
-            situation. Every transaction is different. For advice on your deal, <Link href="/contact" className="text-navy underline underline-offset-4">contact us</Link> or
+            <strong className="font-semibold text-ink">Disclaimer:</strong> This article is general information about
+            Florida real estate and title insurance. It is not legal advice, and reading it does not create an
+            attorney-client relationship. Laws, rates and local customs change, and every transaction is different. For
+            advice on your situation, <Link href="/contact" className="text-navy underline underline-offset-4">contact us</Link> or
             call <a href="tel:3214980135" className="text-navy underline underline-offset-4">(321) 498-0135</a>.
           </p>
         </div>

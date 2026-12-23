@@ -11,7 +11,7 @@ There are two title insurance policies in a typical Florida purchase with a mort
 
 ## The counties where it flips
 
-Florida doesn't have one statewide rule. Most counties follow the seller-pays custom, including Brevard, Orange, Seminole, Volusia, Polk, Hillsborough, Pinellas and Palm Beach. A few counties have the opposite custom, where the buyer usually pays for the owner's policy and picks the title company. Miami-Dade and Broward are the best-known examples, and Collier and Sarasota are commonly included.
+Florida doesn't have one statewide rule. Most counties follow the seller-pays custom, including Brevard, Orange, Seminole, Volusia and Polk. A few counties have the opposite custom, where the buyer usually pays for the owner's policy and picks the title company. Miami-Dade and Broward are the best-known examples, and Collier and Sarasota are commonly included.
 
 If you're buying or selling outside Brevard, ask your realtor or title agent what's customary in that county, because it changes the math on both sides' closing costs.
 
