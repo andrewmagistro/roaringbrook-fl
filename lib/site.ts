@@ -8,6 +8,7 @@ export const PAGES = [
   { path: "/realtors", priority: 0.9 },
   { path: "/lenders", priority: 0.9 },
   { path: "/faq", priority: 0.8 },
+  { path: "/resources", priority: 0.8 },
   { path: "/contact", priority: 0.8 },
   { path: "/start-closing", priority: 0.7 },
   { path: "/submit-contract", priority: 0.7 },

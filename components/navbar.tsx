@@ -13,6 +13,7 @@ const navLinks = [
   { label: "Lenders", href: "/lenders" },
   { label: "Buyers & Sellers", href: "/buyers-sellers" },
   { label: "Meet Chris Kimler", href: "/about" },
+  { label: "Resources", href: "/resources" },
   { label: "Contact", href: "/contact" },
 ];
 
@@ -35,7 +36,7 @@ export default function Navbar() {
         {/* Desktop tabs */}
         <nav className="hidden items-center gap-0.5 lg:flex" aria-label="Main">
           {navLinks.map((link) => {
-            const active = pathname === link.href;
+            const active = link.href === "/" ? pathname === "/" : pathname.startsWith(link.href);
             return (
               <Link
                 key={link.href}

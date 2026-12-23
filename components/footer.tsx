@@ -10,6 +10,7 @@ const audienceLinks = [
 
 const siteLinks = [
   { label: "FAQs", href: "/faq" },
+  { label: "Resources & Guides", href: "/resources" },
   { label: "Contact", href: "/contact" },
   { label: "Start Your Closing", href: "/start-closing" },
   { label: "Submit a Contract", href: "/submit-contract" },
