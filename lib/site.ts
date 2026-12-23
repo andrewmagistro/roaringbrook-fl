@@ -12,4 +12,6 @@ export const PAGES = [
   { path: "/contact", priority: 0.8 },
   { path: "/start-closing", priority: 0.7 },
   { path: "/submit-contract", priority: 0.7 },
+  { path: "/privacy", priority: 0.2 },
+  { path: "/terms", priority: 0.2 },
 ];

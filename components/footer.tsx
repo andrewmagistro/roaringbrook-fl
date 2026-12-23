@@ -185,10 +185,10 @@ export default function Footer() {
             All rights reserved.
           </p>
           <div className="flex gap-6">
-            <a href="#" className="transition-colors hover:text-gold">
+            <a href="/privacy" className="transition-colors hover:text-gold">
               Privacy Policy
             </a>
-            <a href="#" className="transition-colors hover:text-gold">
+            <a href="/terms" className="transition-colors hover:text-gold">
               Terms of Use
             </a>
           </div>
