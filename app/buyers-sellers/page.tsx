@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Building2, Home, MapPin, Laptop, CreditCard, Users, ArrowUpRight } from "lucide-react";
 import PageHero from "@/components/page-hero";
+import RelatedGuides from "@/components/related-guides";
 import StatBar from "@/components/stat-bar";
 
 export const metadata: Metadata = {
@@ -221,6 +222,7 @@ export default function BuyersSellersPage() {
         </div>
       </section>
 
+      <RelatedGuides slugs={["who-pays-for-title-insurance-in-florida", "florida-closing-costs-explained", "owners-vs-lenders-title-insurance"]} />
       <StatBar />
     </>
   );

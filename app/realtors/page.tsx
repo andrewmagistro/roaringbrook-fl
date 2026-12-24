@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import PageHero from "@/components/page-hero";
+import RelatedGuides from "@/components/related-guides";
 import FeatureBlocks, { type FeatureBlock } from "@/components/feature-blocks";
 import StatBar from "@/components/stat-bar";
 
@@ -53,6 +54,7 @@ export default function RealtorsPage() {
         intro="You can be confident your deal is in the right hands. Accurate files, early requirements, and an experienced team working for you."
       />
       <FeatureBlocks blocks={blocks} />
+      <RelatedGuides slugs={["who-chooses-the-title-company-in-florida", "common-title-problems-in-florida", "fsbo-closing-in-florida"]} />
       <StatBar />
     </>
   );

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import PageHero from "@/components/page-hero";
+import RelatedGuides from "@/components/related-guides";
 import FeatureBlocks, { type FeatureBlock } from "@/components/feature-blocks";
 import StatBar from "@/components/stat-bar";
 
@@ -59,6 +60,7 @@ export default function LendersPage() {
         intro="Clean commitments, protected wires, and recording that happens when it should. Attorney-led title work that keeps your lien position secure."
       />
       <FeatureBlocks blocks={blocks} />
+      <RelatedGuides slugs={["wire-fraud-real-estate-closings", "remote-and-mobile-closings-in-florida", "florida-title-insurance-rates-explained"]} />
       <StatBar />
     </>
   );

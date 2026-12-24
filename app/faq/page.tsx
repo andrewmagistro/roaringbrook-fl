@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import PageHero from "@/components/page-hero";
+import RelatedGuides from "@/components/related-guides";
 import FAQ from "@/components/faq";
 import { faqs } from "@/lib/faqs";
 
@@ -32,6 +33,7 @@ export default function FaqPage() {
         intro="Title insurance confuses almost everyone. Here are the questions we get asked most, answered the way we'd explain them to a neighbor."
       />
       <FAQ />
+      <RelatedGuides slugs={["florida-title-insurance-rates-explained", "what-is-a-title-search-florida", "selling-inherited-property-in-florida"]} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
